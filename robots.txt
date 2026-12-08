@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://ivawingfgj.github.io/sitemap.xml

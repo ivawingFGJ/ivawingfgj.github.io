@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="700" viewBox="0 0 900 700">
+<rect width="900" height="700" fill="#f1e7df"/>
+<circle cx="730" cy="115" r="110" fill="#fff" opacity=".34"/>
+<circle cx="145" cy="590" r="150" fill="#fff" opacity=".22"/>
+<path d="M280 190 C300 430 600 430 620 190" fill="none" stroke="#b98a57" stroke-width="16" stroke-linecap="round"/><circle cx="450" cy="420" r="56" fill="#f8fbff" stroke="#9fb7ca" stroke-width="8"/>
+<text x="450" y="600" text-anchor="middle" font-family="Georgia,serif" font-size="32" font-weight="700" fill="#2a211d">Nova Chain</text>
+<text x="450" y="640" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="16" letter-spacing="4" fill="#8c6e5a">IVAWING FGJ</text>
+</svg>
